@@ -45,7 +45,7 @@ CREATE TABLE template_exercises (
         ON DELETE CASCADE
 );
 
---- Seed Data
+-- Seed Data
 INSERT INTO users (name, goal, chest, biceps, triceps, quads) VALUES
 ('Alex Smith', 'Hypertrophy', 1, 1, 1, 0),
 ('Jordan Lee', 'Strength', 0, 0, 0, 1),
